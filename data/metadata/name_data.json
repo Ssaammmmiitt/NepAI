@@ -2422,5 +2422,9 @@
   "NICEF": {
     "name": "NIC ASIA Equity Opportunity Fund",
     "sector": 12
+  },
+  "GLBSLP": {
+    "name": "Gurans Laghubitta Bittiya Sanstha Limited Promoter Share",
+    "sector": 1
   }
 }
