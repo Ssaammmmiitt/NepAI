@@ -2426,5 +2426,9 @@
   "GLBSLP": {
     "name": "Gurans Laghubitta Bittiya Sanstha Limited Promoter Share",
     "sector": 1
+  },
+  "RBBD89": {
+    "name": "6% RBBL Debenture 2089",
+    "sector": 6
   }
 }
